@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar {/*vai fazer a barra de rolagem desaparecer*/
+    width: 0px;
+    height: 0px;
+
+}
+img {
+    width: 100vw;
+
+}
+
+a {
+    display: block;
+    background-color: #f77b7b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-width: bolder;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.79);
+
+
+}
+a:hover {
+    color: #aaff00;
+    background-color: #ae242f;
+}
